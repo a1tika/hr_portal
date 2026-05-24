@@ -1,4 +1,4 @@
-# HR Job Portal
+# Job Portal
 
 A full-stack web application for managing job postings and candidate applications. HR users can create and manage job listings, review applicants, track hiring pipelines, and send mass emails to candidates. Candidates can browse open positions, submit applications, and monitor their application status.
 

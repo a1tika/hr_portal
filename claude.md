@@ -1,4 +1,4 @@
-# HR Job Portal — Project Instructions
+# Job Portal — Project Instructions
 
 This file is the single source of truth for building and maintaining this repository. Any AI assistant or developer working on this project must read and follow these instructions before writing code.
 
@@ -6,7 +6,7 @@ This file is the single source of truth for building and maintaining this reposi
 
 ## 1. Assignment Objective
 
-Build a **production-ready, full-stack HR Job Portal** with two distinct user roles:
+Build a **production-ready, full-stack Job Portal** with two distinct user roles:
 
 | Role | Purpose |
 |------|---------|
@@ -243,7 +243,7 @@ The README is part of the submission. It must include all sections below.
 
 ### a) Project Overview
 
-Brief description: HR Job Portal for posting jobs (HR) and applying to jobs (Candidates).
+Brief description: Job Portal for posting jobs (HR) and applying to jobs (Candidates).
 
 ### b) Architecture
 

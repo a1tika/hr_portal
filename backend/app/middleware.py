@@ -6,7 +6,7 @@ from fastapi import Request, status
 from fastapi.responses import JSONResponse
 from starlette.middleware.base import BaseHTTPMiddleware
 
-logger = logging.getLogger("hr_portal")
+logger = logging.getLogger("job_portal")
 
 
 class RequestLoggingMiddleware(BaseHTTPMiddleware):

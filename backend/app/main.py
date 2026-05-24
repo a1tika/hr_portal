@@ -14,7 +14,7 @@ logging.basicConfig(
 )
 
 app = FastAPI(
-    title="HR Job Portal API",
+    title="Job Portal API",
     version="1.0.0",
     description="API for managing job postings and candidate applications",
 )
